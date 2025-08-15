@@ -1,0 +1,52 @@
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blueviolet;
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+.controls  {
+  display: flex;
+  justify-content: center; 
+  gap: 15px; 
+  margin: 20px 0; 
+}
+
+#reset, #new-game {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: brown;
+  border-radius: 5%;
+ 
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, auto); 
+  gap: 10px; 
+  justify-content: center; 
+  color: blue;
+}
+
+.btn {
+  padding: 20px;
+  font-size: 18px;
+  color: rgb(255, 0, 0);
+  border-radius: 10%;
+}
+
+#winner{
+  font-weight: bold;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: brown;
+  border-radius: 5%;
+  display: flex;
+  justify-content: center; 
+  gap: 15px; 
+  margin: 20px 0; 
+}
